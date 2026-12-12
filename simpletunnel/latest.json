@@ -1,22 +1,22 @@
 {
-  "versionName": "1.15.1",
-  "versionCode": 46,
-  "notes": "- 引擎日志改为真正分级（debug / info / warn）：每个请求的访问日志和路由命中日志只在 debug 级别输出，失败、重试和断开归到 warn；移除原先按关键词过滤的 error 级别\n- 网络引擎升级 sing-tun：修复协议栈在系统内存紧张时重置连接、读错误后短暂卡住、UDP 突发流量丢包等问题\n- Naive 升级 cronet-go：修复一处可能导致崩溃的问题，修复纯 IPv6 网络下无法解析服务器\n- Hysteria2 升级 sing-quic / quic-go 0.66：混淆性能和拥塞控制修复\n- xtunnel 升级 smux：修复连接半关闭和关闭时的竞态\n- 局域网 HTTP 代理随 sing 升级获得若干兼容性修复",
+  "versionName": "1.15.2",
+  "versionCode": 47,
+  "notes": "- 安装包缩小约三分之一（arm64 从 23.4MB 降到 15.5MB）：构建时会去掉 Go 引擎原生库的调试符号\n- Android 构建工具和依赖升级：AGP 9.5、Kotlin 2.5、Compose BOM 2026.12、okhttp 5 等\n- 移除 Xray 时代遗留的 gRPC 统计接口等无用代码",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.1/SimpleTunnel-1.15.1-arm64-v8a.apk",
-      "sha256": "08582de5034cb97204a215a32dd56343bf3ac3f463f96bbbfc3ba2f27cadc22e",
-      "size": 23246604
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.2/SimpleTunnel-1.15.2-arm64-v8a.apk",
+      "sha256": "65eb89998edbec54d69d500319ba01f8bd30a387db6561563f20caf5e49ef990",
+      "size": 15527026
     },
     "x86_64": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.1/SimpleTunnel-1.15.1-x86_64.apk",
-      "sha256": "42a03751221015d0dabfb2cf251b0d31f93af0e38597bd84c36f5125c3d90b77",
-      "size": 23973574
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.2/SimpleTunnel-1.15.2-x86_64.apk",
+      "sha256": "59d662aa0888e35b029a492ab6853636d12bf8e8712493ac8f41cf83f83dab64",
+      "size": 16176236
     },
     "universal": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.1/SimpleTunnel-1.15.1-universal.apk",
-      "sha256": "cfe87e8c4d1377f66d5efa3c8638a6c141c64f71dec3af43d7dc553ef6833f0d",
-      "size": 41732577
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.2/SimpleTunnel-1.15.2-universal.apk",
+      "sha256": "57f2f036af12bf6eae6e27015a4812488b63bdca570eb11b688c0054390d85fd",
+      "size": 26939923
     }
   }
 }
