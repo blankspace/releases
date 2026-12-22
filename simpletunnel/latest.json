@@ -1,22 +1,22 @@
 {
-  "versionName": "1.15.2",
-  "versionCode": 47,
-  "notes": "- 安装包缩小约三分之一（arm64 从 23.4MB 降到 15.5MB）：构建时会去掉 Go 引擎原生库的调试符号\n- Android 构建工具和依赖升级：AGP 9.5、Kotlin 2.5、Compose BOM 2026.12、okhttp 5 等\n- 移除 Xray 时代遗留的 gRPC 统计接口等无用代码",
+  "versionName": "1.16.0",
+  "versionCode": 48,
+  "notes": "- 新增 Tailscale：设置里打开开关并登录后，手机上的应用可以直接访问 tailnet 里的设备（100.x 地址和 *.ts.net 域名），与代理同时使用，不需要再装 Tailscale 客户端\n- 省电：第一次访问 tailnet 时才连接，空闲 2 分钟后自动断开；熄屏 5 分钟后会断开所有 tailnet 连接，亮屏后再次访问时自动恢复\n- 安全：tailnet 里的其他设备无法连入手机，局域网 HTTP 代理的客户端也不能访问 tailnet\n- 默认关闭；安装包因此增大约 4MB（arm64 为 19.3MB）",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.2/SimpleTunnel-1.15.2-arm64-v8a.apk",
-      "sha256": "65eb89998edbec54d69d500319ba01f8bd30a387db6561563f20caf5e49ef990",
-      "size": 15527026
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.16.0/SimpleTunnel-1.16.0-arm64-v8a.apk",
+      "sha256": "201c8de74ed029d085c08fb398fe25536d0f435911e28bf85ad3f8856ad8e43d",
+      "size": 19311562
     },
     "x86_64": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.2/SimpleTunnel-1.15.2-x86_64.apk",
-      "sha256": "59d662aa0888e35b029a492ab6853636d12bf8e8712493ac8f41cf83f83dab64",
-      "size": 16176236
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.16.0/SimpleTunnel-1.16.0-x86_64.apk",
+      "sha256": "8e3b69e0aad37b555362d2ce39d0750475a6c628ecec7340e5e803653a2dfdfb",
+      "size": 20254560
     },
     "universal": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.15.2/SimpleTunnel-1.15.2-universal.apk",
-      "sha256": "57f2f036af12bf6eae6e27015a4812488b63bdca570eb11b688c0054390d85fd",
-      "size": 26939923
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.16.0/SimpleTunnel-1.16.0-universal.apk",
+      "sha256": "4ca7a4b6bf2ecc00c061841e6791a856f76d64a9f835f69bfe63a27e90609e8f",
+      "size": 34782123
     }
   }
 }
