@@ -1,22 +1,22 @@
 {
-  "versionName": "1.16.0",
-  "versionCode": 48,
-  "notes": "- 新增 Tailscale：设置里打开开关并登录后，手机上的应用可以直接访问 tailnet 里的设备（100.x 地址和 *.ts.net 域名），与代理同时使用，不需要再装 Tailscale 客户端\n- 省电：第一次访问 tailnet 时才连接，空闲 2 分钟后自动断开；熄屏 5 分钟后会断开所有 tailnet 连接，亮屏后再次访问时自动恢复\n- 安全：tailnet 里的其他设备无法连入手机，局域网 HTTP 代理的客户端也不能访问 tailnet\n- 默认关闭；安装包因此增大约 4MB（arm64 为 19.3MB）",
+  "versionName": "1.17.0",
+  "versionCode": 49,
+  "notes": "- 新增 Tailscale 设备页：查看本机和其他设备，点一下即可复制 IP 或域名\n- 修改设置立即生效：节点和 VPN 设置自动重连，规则和日志级别不断线\n- 修复 TXT、SRV、MX 等 DNS 查询失败\n- 直连 UDP 改为全锥形 NAT，改善联机和 P2P\n- 仪表盘显示当前节点、连接状态、延迟和实时网速\n- 网络切换后重连更可靠\n- 通过链接或分享导入配置前先确认；不再支持 simplexray:// 链接\n- ECH 不再静默降级：设置了 fallback: false 的节点，取不到 ECH 配置时不会连接\n- 局域网代理只接受内网设备，可设置密码（用户名 simpletunnel）\n- 备份包含全部设置；关闭系统备份；日志上限 2 MB\n- 通知改为静默，并增加“断开”按钮\n- 补全中文、俄语和印尼语翻译",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.16.0/SimpleTunnel-1.16.0-arm64-v8a.apk",
-      "sha256": "201c8de74ed029d085c08fb398fe25536d0f435911e28bf85ad3f8856ad8e43d",
-      "size": 19311562
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.17.0/SimpleTunnel-1.17.0-arm64-v8a.apk",
+      "sha256": "45075ff085bb531dd293c2d652c2c6e94399fae2ea43068b1e0fce9f47e7f043",
+      "size": 19411367
     },
     "x86_64": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.16.0/SimpleTunnel-1.16.0-x86_64.apk",
-      "sha256": "8e3b69e0aad37b555362d2ce39d0750475a6c628ecec7340e5e803653a2dfdfb",
-      "size": 20254560
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.17.0/SimpleTunnel-1.17.0-x86_64.apk",
+      "sha256": "508fadc42c87aea76dbc5de87afc19b96e1a6bef757cab5f689087b75d531c70",
+      "size": 20357089
     },
     "universal": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.16.0/SimpleTunnel-1.16.0-universal.apk",
-      "sha256": "4ca7a4b6bf2ecc00c061841e6791a856f76d64a9f835f69bfe63a27e90609e8f",
-      "size": 34782123
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.17.0/SimpleTunnel-1.17.0-universal.apk",
+      "sha256": "66dcd2a83945fa421da5987c1971f90134916df7c2bd98ecbca675293646728f",
+      "size": 34930960
     }
   }
 }
