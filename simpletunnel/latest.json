@@ -1,22 +1,22 @@
 {
-  "versionName": "1.18.0",
-  "versionCode": 50,
-  "notes": "- 全新界面：连接状态、实时网速和节点合并到一页，分流规则按实际判断顺序排成一张列表，设置重新分组\n- 新增“最近的连接”：在“分流”页打开，查看每个应用访问了哪里、走代理还是直连、由哪条规则决定，可搜索和筛选，也可以直接把应用设为始终走代理。只在内存里记录，不存盘\n- 连接、通知和快捷开关显示的状态保持一致，连接失败时说明原因\n- 开启“绕过局域网”后，局域网设备不再受 UDP 端口拦截影响\n- 修复部分连接末尾丢数据、对方关闭后转发卡住的问题\n- 更新 Tailscale、NaiveProxy 和 Hysteria2 核心组件；已登录的 Tailscale 一般不需要重新登录",
+  "versionName": "1.19.0",
+  "versionCode": 51,
+  "notes": "- “分流”页分成两组：先看哪些应用进隧道，“强制代理应用”放在最上面，不用再另外勾选“分应用代理”；再按顺序看每个连接走哪条路\n- 可以单独设置这个应用的语言：在“设置 > 语言”里选，也可以在 Android 13 及以上的系统“应用语言”里选\n- 左右滑动即可切换“连接”“分流”“设置”\n- 修复界面重新加载时可能再次弹出之前分享的节点",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.18.0/SimpleTunnel-1.18.0-arm64-v8a.apk",
-      "sha256": "abf1fba500bd6954e30e6ed8aae3be6437e80259ff1cdaf8014bb28b3541cd18",
-      "size": 16603258
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.0/SimpleTunnel-1.19.0-arm64-v8a.apk",
+      "sha256": "9ff3b5b46055a136f9598adc260ad8c481e12fe9e39b43d7dad9bf14288b2ba2",
+      "size": 17021123
     },
     "x86_64": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.18.0/SimpleTunnel-1.18.0-x86_64.apk",
-      "sha256": "6e96bd33d2d97195eb7099cdefd2c2fb7386a178388282f9c4a0c901d529fa2c",
-      "size": 17337416
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.0/SimpleTunnel-1.19.0-x86_64.apk",
+      "sha256": "4d0e337f675064ca41c0e66b8036b8cffad0b165397fbbf9fdbcf09f49e81bb9",
+      "size": 17755281
     },
     "universal": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.18.0/SimpleTunnel-1.18.0-universal.apk",
-      "sha256": "93842e8e4b545b8b6b458ad225f7ba19b8852b4a61efac5a77c2f7fccad2971d",
-      "size": 29127431
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.0/SimpleTunnel-1.19.0-universal.apk",
+      "sha256": "1aee14a7ae59050727f67a95bbb8e3f4e70689d40a047330a29d0c59cb513e61",
+      "size": 29545296
     }
   }
 }
