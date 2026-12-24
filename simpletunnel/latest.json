@@ -1,22 +1,22 @@
 {
-  "versionName": "1.19.1",
-  "versionCode": 52,
-  "notes": "- 连接 / 断开按钮移到隧道图下面，不再紧挨底部标签，节点列表也多出一些空间",
+  "versionName": "1.20.0",
+  "versionCode": 53,
+  "notes": "- 节点列表显示每个节点本月用掉的流量，节点菜单里可以查看最近 12 个月。只统计经过节点的流量，直连和 Tailscale 不算；关闭“收集统计与流量”后不记录\n- 连接页换成更简洁的隧道图，节点名称下只显示节点类型，流量合计注明为本次连接\n- 修复 xtunnel 节点上部分请求收不到完整响应的问题，提前关闭的连接会立即通知服务器释放\n- xtunnel 失效的通道更快被发现并重连，网络不稳时不再过于频繁地重试\n- 断开连接时不再卡住界面",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.1/SimpleTunnel-1.19.1-arm64-v8a.apk",
-      "sha256": "db540b05db56daae8b439f2f414a887c7af2c40b702c957aa8df5af798443782",
-      "size": 17021039
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.20.0/SimpleTunnel-1.20.0-arm64-v8a.apk",
+      "sha256": "cca6890be22c009b075d3ce92095268c45dff61f12db531dbbae43514f8604cb",
+      "size": 17026663
     },
     "x86_64": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.1/SimpleTunnel-1.19.1-x86_64.apk",
-      "sha256": "7774c4f70da4fabfd930f855bc36a145b59759e60760f7f16aa18d05ecebf2cb",
-      "size": 17755197
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.20.0/SimpleTunnel-1.20.0-x86_64.apk",
+      "sha256": "48c92281f16660cbb02cf58822b47c944541c47eb727c113c2a8efc9088f8033",
+      "size": 17761141
     },
     "universal": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.1/SimpleTunnel-1.19.1-universal.apk",
-      "sha256": "29222840eadc3fd0f22951031b426a0ab745f964238ec45d87ee6123ff9153bc",
-      "size": 29545208
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.20.0/SimpleTunnel-1.20.0-universal.apk",
+      "sha256": "7ab740f7d94fb99c13d293b329265854e2d0621186927a845b180604ba80d642",
+      "size": 29555812
     }
   }
 }
