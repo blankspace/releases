@@ -1,0 +1,1 @@
+{"version":"1.14.11-xt.4","notes":"- 修复部分请求收不到完整响应的问题；提前关闭的连接会立即通知服务器释放\n- 失效的通道更快被发现并重连，网络不稳时不再过于频繁地重试","url":"https://github.com/blankspace/releases/releases/download/xt-core-v1.14.11-xt.4/xt-core-1.14.11-xt.4-windows-amd64.zip","sha256":"b5ad4489d5b312b7da6a6656af68125a24a7bd243757ef8a652e6cd8cdf88aab","size":30830675}
