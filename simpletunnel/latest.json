@@ -1,22 +1,22 @@
 {
-  "versionName": "1.19.0",
-  "versionCode": 51,
-  "notes": "- “分流”页分成两组：先看哪些应用进隧道，“强制代理应用”放在最上面，不用再另外勾选“分应用代理”；再按顺序看每个连接走哪条路\n- 可以单独设置这个应用的语言：在“设置 > 语言”里选，也可以在 Android 13 及以上的系统“应用语言”里选\n- 左右滑动即可切换“连接”“分流”“设置”\n- 修复界面重新加载时可能再次弹出之前分享的节点",
+  "versionName": "1.19.1",
+  "versionCode": 52,
+  "notes": "- 连接 / 断开按钮移到隧道图下面，不再紧挨底部标签，节点列表也多出一些空间",
   "apks": {
     "arm64-v8a": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.0/SimpleTunnel-1.19.0-arm64-v8a.apk",
-      "sha256": "9ff3b5b46055a136f9598adc260ad8c481e12fe9e39b43d7dad9bf14288b2ba2",
-      "size": 17021123
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.1/SimpleTunnel-1.19.1-arm64-v8a.apk",
+      "sha256": "db540b05db56daae8b439f2f414a887c7af2c40b702c957aa8df5af798443782",
+      "size": 17021039
     },
     "x86_64": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.0/SimpleTunnel-1.19.0-x86_64.apk",
-      "sha256": "4d0e337f675064ca41c0e66b8036b8cffad0b165397fbbf9fdbcf09f49e81bb9",
-      "size": 17755281
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.1/SimpleTunnel-1.19.1-x86_64.apk",
+      "sha256": "7774c4f70da4fabfd930f855bc36a145b59759e60760f7f16aa18d05ecebf2cb",
+      "size": 17755197
     },
     "universal": {
-      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.0/SimpleTunnel-1.19.0-universal.apk",
-      "sha256": "1aee14a7ae59050727f67a95bbb8e3f4e70689d40a047330a29d0c59cb513e61",
-      "size": 29545296
+      "url": "https://github.com/blankspace/releases/releases/download/simpletunnel-v1.19.1/SimpleTunnel-1.19.1-universal.apk",
+      "sha256": "29222840eadc3fd0f22951031b426a0ab745f964238ec45d87ee6123ff9153bc",
+      "size": 29545208
     }
   }
 }
