@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "notes": "- 电脑和手机都可以在线更新：电脑在命令面板打开“Update Herdr extras and Pair phone”，手机启动时自动检查，也可以在设置里检查\n- 电脑：Ctrl+Shift+N 新建空间时可以选择文件夹，本机和远程机器用同一个选择界面\n- 手机：新建标签页时可以选择终端，或直接启动电脑上已安装的智能体\n- 手机：关闭最后一个终端后保留空间，可以在原来的文件夹里重新开始\n- 电脑：Ctrl+Shift+W 弹出的确认框可以用回车和 Esc 操作",
+  "setup": {
+    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.0/herdr-0.2.0-windows-amd64.zip",
+    "sha256": "85b13af3a216685e8f3ce8bea7e07224472b520582f72a81f7a83ea848fbe76c",
+    "size": 5863525
+  },
+  "apk": {
+    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.0/herdr-0.2.0.apk",
+    "sha256": "a13d93ee715f522e2f94c449df6e56d03da82c84b77f0a04f48ad07ed5d9c5c0",
+    "size": 37315063
+  }
+}
