@@ -1,10 +1,10 @@
 {
-  "version": "0.2.1",
-  "notes": "- 电脑：Ctrl+Shift+N 选择文件夹时，切换目录快了十多倍\n- 电脑：修复安装或更新后，解压出来的临时文件夹删不掉的问题\n- 电脑和手机从此各有版本号。手机这次更新只改了检查更新的方式，以后只更新电脑时不会再提示手机",
+  "version": "0.2.2",
+  "notes": "- 电脑：修复远程访问开着时，在线更新装完后一直不结束的问题\n- 电脑：Ctrl+Shift+N 选择文件夹时，切换目录快了十多倍（0.2.1）\n- 手机没有新变化。已是 0.2.1 的手机不会再收到提示",
   "setup": {
-    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.1/herdr-0.2.1-windows-amd64.zip",
-    "sha256": "1fb6272aed5b2a5c11a854b0db41d91a736f002a91d3896a253cb8b7851af38d",
-    "size": 5890195
+    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.2/herdr-0.2.2-windows-amd64.zip",
+    "sha256": "afd75e9469e489929a01a1645427ce7c3df3fbcf2b71f1e426b15871a3eae060",
+    "size": 5886442
   },
   "apk": {
     "version": "0.2.1",
