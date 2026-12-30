@@ -1,14 +1,16 @@
 {
-  "version": "0.2.0",
-  "notes": "- 电脑和手机都可以在线更新：电脑在命令面板打开“Update Herdr extras and Pair phone”，手机启动时自动检查，也可以在设置里检查\n- 电脑：Ctrl+Shift+N 新建空间时可以选择文件夹，本机和远程机器用同一个选择界面\n- 手机：新建标签页时可以选择终端，或直接启动电脑上已安装的智能体\n- 手机：关闭最后一个终端后保留空间，可以在原来的文件夹里重新开始\n- 电脑：Ctrl+Shift+W 弹出的确认框可以用回车和 Esc 操作",
+  "version": "0.2.1",
+  "notes": "- 电脑：Ctrl+Shift+N 选择文件夹时，切换目录快了十多倍\n- 电脑：修复安装或更新后，解压出来的临时文件夹删不掉的问题\n- 电脑和手机从此各有版本号。手机这次更新只改了检查更新的方式，以后只更新电脑时不会再提示手机",
   "setup": {
-    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.0/herdr-0.2.0-windows-amd64.zip",
-    "sha256": "85b13af3a216685e8f3ce8bea7e07224472b520582f72a81f7a83ea848fbe76c",
-    "size": 5863525
+    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.1/herdr-0.2.1-windows-amd64.zip",
+    "sha256": "1fb6272aed5b2a5c11a854b0db41d91a736f002a91d3896a253cb8b7851af38d",
+    "size": 5890195
   },
   "apk": {
-    "url": "https://github.com/blankspace/releases/releases/download/herdr-v0.2.0/herdr-0.2.0.apk",
-    "sha256": "a13d93ee715f522e2f94c449df6e56d03da82c84b77f0a04f48ad07ed5d9c5c0",
-    "size": 37315063
+    "version": "0.2.1",
+    "notes": "- 手机和电脑从此各有版本号：以后只更新电脑时，手机不会再收到提示\n- 其他功能没有变化",
+    "url": "https://github.com/blankspace/releases/releases/download/herdr-mobile-v0.2.1/herdr-0.2.1.apk",
+    "sha256": "19894206fb9271a6c02bd03658583d98496fe009d319aceba5a754ecfddc0659",
+    "size": 37315067
   }
 }
